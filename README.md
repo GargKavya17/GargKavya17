@@ -548,9 +548,7 @@ Kavya Garg:
 
 ![Contribution Snake](https://raw.githubusercontent.com/GargKavya17/Kavyagarg/output/github-contribution-grid-snake-dark.svg)
 
-    <img width="100%"
-      alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/GargKavya17/GargKavya17/output/github-contribution-grid-snake-dark.svg">
+  
   </picture>
 
 </div>
