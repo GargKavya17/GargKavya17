@@ -511,7 +511,7 @@ Kavya Garg:
 
 ## Contribution Snake
 
-![Contribution Snake](https://raw.githubusercontent.com/GargKavya17/Kavyagarg/output/github-contribution-grid-snake-dark.svg)
+![Contribution Snake](https://raw.githubusercontent.com/GargKavya17/GargKavya17/output/github-contribution-grid-snake-dark.svg)
 
   
   </picture>
