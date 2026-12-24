@@ -546,16 +546,27 @@ Kavya Garg:
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:4C1D95,100:0D1117&height=140&section=footer"/>
 
 </div>
+---
+
 ## Contribution Snake
 
 <div align="center">
 
   <picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/GargKavya17/GargKavya17/output/github-contribution-grid-snake-dark.svg">
+      srcset="https://raw.githubusercontent.com/GargKavya17/Kavyagarg/output/github-contribution-grid-snake-dark.svg">
 
     <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/GargKavya17/GargKavya17/output/github-contribution-grid-snake.svg">
+      srcset="https://raw.githubusercontent.com/GargKavya17/Kavyagarg/output/github-contribution-grid-snake.svg">
+
+    <img width="100%"
+      alt="Purple Contribution Snake"
+      src="https://raw.githubusercontent.com/GargKavya17/Kavyagarg/output/github-contribution-grid-snake-dark.svg">
+  </picture>
+
+</div>
+
+---
 
     <img width="100%"
       alt="GitHub Contribution Snake"
