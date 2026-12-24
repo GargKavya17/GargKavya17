@@ -543,10 +543,6 @@ Kavya Garg:
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Always+learning.+Always+building.;Stay+curious.+Stay+secure."/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:4C1D95,100:0D1117&height=140&section=footer"/>
-
-</div>
----
 
 ## Contribution Snake
 
