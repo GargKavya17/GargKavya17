@@ -428,43 +428,7 @@ Contributing to the planning, coordination and execution of student-led technica
 
 ---
 
-## GitHub Trophies
 
-<div align="center">
-
-<a href="https://github.com/GargKavya17">
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=GargKavya17&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=7" alt="GitHub Trophies"/>
-</a>
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<a href="https://github.com/GargKavya17">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=GargKavya17&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&area_color=4C1D95&hide_border=true&radius=12&custom_title=GitHub%20Contribution%20Activity" alt="Contribution Activity Graph"/>
-</a>
-
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GargKavya17/GargKavya17/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GargKavya17/GargKavya17/output/github-contribution-grid-snake.svg">
-  <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/GargKavya17/GargKavya17/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
----
 
 ## Current Focus
 
