@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:8B5CF6&height=230&section=header&text=Kavya%20Garg&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Digital%20Forensics%20%7C%20Software%20Engineering&descAlignY=58&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:4C1D95,100:8B5CF6&height=230&section=header&text=Kavya%20Garg&EnthusiastfontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20Digital%20Forensics%20%7&descAlignY=58&descSize=18"/>
 
 <a href="https://github.com/GargKavya17">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Cybersecurity+and+Digital+Forensics+Student;Aspiring+Ethical+Hacker;Network+Security+Enthusiast;Python+%7C+Java+%7C+Linux;Exploring+AI+in+Cybersecurity;Building+Secure+and+Intelligent+Systems"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Cybersecurity+and+Digital+Forensics+Student;Aspiring+Ethical+Hacker;Network+Security+Enthusiast;Python+%7C+Java+%7C+Linux;Building+Secure+and+Intelligent+Systems"/>
 </a>
 
 <br><br>
@@ -15,7 +15,6 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white)](#featured-projects)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kavya1712/)
 [![Email](https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gargkavya931@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GargKavya17)
@@ -34,7 +33,7 @@
 
 I'm **Kavya Garg**, a second-year Computer Science Engineering student specializing in **Cybersecurity and Digital Forensics at UPES, Dehradun**.
 
-My interests lie at the intersection of cybersecurity, software engineering, artificial intelligence and computer networking. I enjoy understanding how systems work, identifying security risks and developing practical solutions to real-world problems.
+My interests span cybersecurity, artificial intelligence and computer networking. I enjoy exploring how systems work, identifying security risks and developing practical solutions to real-world problems. Beyond academics, I love watching sports, exploring different art forms and discovering new ways to express my creativity.
 
 I have worked on network intrusion detection, digital forensic investigations, Python automation and research involving machine learning for network security.
 
@@ -49,9 +48,6 @@ I have worked on network intrusion detection, digital forensic investigations, P
 
 ![Internships](https://img.shields.io/badge/Cybersecurity%20Internships-6D28D9?style=flat-square)
 ![Research](https://img.shields.io/badge/Research%20Opportunities-7C3AED?style=flat-square)
-![Collaboration](https://img.shields.io/badge/Project%20Collaborations-8B5CF6?style=flat-square)
-![Open Source](https://img.shields.io/badge/Open%20Source-4F46E5?style=flat-square)
-![Hackathons](https://img.shields.io/badge/Hackathons-2563EB?style=flat-square)
 
 ---
 
@@ -248,37 +244,48 @@ Developed a permission-aware Discord bot that combines asynchronous programming 
 <br>
 
 <details>
-<summary><b>04 &nbsp; | &nbsp; MLFQ — CPU Scheduling & Starvation Mitigation</b></summary>
+<summary><b>05 &nbsp; | &nbsp; Voting Management System — Digital Election Platform</b></summary>
 
 <br>
 
-An operating systems project investigating process starvation in Multilevel Feedback Queue scheduling through periodic priority boosting.
+A digital voting management application designed to simplify the election process, manage voter records, streamline vote casting and automate election result calculation.
 
 | Attribute | Details |
 |:---|:---|
-| **Stack** | Python, Ubuntu Linux |
-| **Scale** | 16-process simulation dataset |
-| **Performance** | Waiting time and turnaround time comparison |
-| **Security** | Resource fairness and starvation mitigation |
-| **Impact** | Evaluation of scheduling fairness across boost intervals |
-| **Repository** | [Browse GitHub Repositories](https://github.com/GargKavya17?tab=repositories) |
+| **Domain** | Software Engineering & Digital Governance |
+| **Core Functionality** | Voter Management and Election Processing |
+| **Performance Goal** | Automated vote counting and result generation |
+| **Security Focus** | Voter authentication and duplicate vote prevention |
+| **Impact Goal** | Reduced manual effort and improved election management |
+| **Repository** | [View GitHub Repositories](https://github.com/GargKavya17?tab=repositories) |
 
 ### Key Features
 
-- Multilevel Feedback Queue simulation.
-- Periodic priority boosting.
-- Multiple boost interval comparisons.
-- Waiting time and turnaround time calculations.
-- Context-switch analysis.
-- Graphical performance comparison.
+- Voter registration and authentication.
+- Candidate registration and management.
+- Digital vote casting.
+- Duplicate voting prevention.
+- Automated vote counting.
+- Election result generation.
+- Administrative management.
 
 ### Engineering Focus
 
-Investigated how priority boosting affects CPU allocation and process starvation by comparing scheduling behavior across different configurations.
+The project explores digital election management through structured data handling, input validation and voting workflows, with particular emphasis on maintaining data integrity and ensuring a fair voting process.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-6D28D9?style=flat-square&logo=ubuntu&logoColor=white)
-![OS](https://img.shields.io/badge/Operating%20Systems-4F46E5?style=flat-square)
+### Cybersecurity Relevance
+
+- Authentication and authorization.
+- Data integrity and validation.
+- Prevention of unauthorized voting.
+- Duplicate transaction prevention.
+- Secure record management.
+
+![Voting System](https://img.shields.io/badge/Voting%20System-6D28D9?style=flat-square)
+![Authentication](https://img.shields.io/badge/Authentication-7C3AED?style=flat-square)
+![Data Integrity](https://img.shields.io/badge/Data%20Integrity-4F46E5?style=flat-square)
+![Security](https://img.shields.io/badge/Security-6366F1?style=flat-square)
+![Software Engineering](https://img.shields.io/badge/Software%20Engineering-4338CA?style=flat-square)
 
 </details>
 
@@ -398,12 +405,12 @@ Contributing to the planning, coordination and execution of student-led technica
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-4F46E5?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-7C3AED?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-4338CA?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Kavya-Garg-2006/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-4F46E5?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/gargkavk0wb?tab=activity)
 
 </div>
+
+---
 
 ---
 
@@ -464,12 +471,7 @@ Kavya Garg:
   Open To:
     - Cybersecurity Internships
     - Research Collaborations
-    - Open Source Contributions
-    - Technical Hackathons
-
-  Career Goal:
-    - Cybersecurity Engineer
-    - Penetration Tester
+    
 ```
 
 ---
@@ -487,9 +489,7 @@ Kavya Garg:
 <a href="https://github.com/GargKavya17">
 <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="#featured-projects">
-<img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+
 
 <br><br>
 
@@ -501,7 +501,8 @@ Kavya Garg:
 
 <div align="center">
 
-### *"Understand the system. Question its assumptions. Engineer its security."*
+### “The only true wisdom is in knowing you know nothing.”
+— Socrates."*
 
 <br>
 
